@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        :root {
+            --gold: #d4af37;
+        }
+
+
+        .loyalty-section {
+            background: #ffffff;
+            font-family: "Reem Kufi", sans-serif;
+            text-align: center;
+        }
+
+
+        .loyalty-heading {
+            padding: 2.5rem 1rem 1.5rem;
+        }
+
+        .loyalty-heading h2 {
+            font-size: 2.4rem;
+            letter-spacing: 0.12em;
+            font-weight: 600;
+        }
+
+        .gold-text {
+            color: var(--gold);
+        }
+
+
+        .loyalty-image-wrap {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .loyalty-image-wrap img {
+            width: 100%;
+            display: block;
+        }
+
+        .loyalty-image-wrap::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 140px;
+            background: #ffffff;
+            bottom: -80px;
+            transform: skewY(-4deg);
+            transform-origin: 100% 0;
+        }
+
+        :root {
+            --gold: #d4af37;
+            --text-main: #111111;
+        }
+
+        /* main wrapper */
+        .services-grid {
+            max-width: 1200px;
+            margin: 3rem auto 3rem;
+            padding: 0 5vw;
+            display: flex;
+            justify-content: space-between;
+            gap: 3rem;
+            font-family: "Reem Kufi", sans-serif;
+        }
+
+        /* each column */
+        .service-col h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--text-main);
+        }
+
+        .service-col ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .service-col ul li {
+            font-size: 1.05rem;
+            margin: 0.25rem 0;
+            padding-left: 1.6rem;
+            position: relative;
+        }
+
+        /* golden round bullet */
+        .service-col ul li::before {
+            content: "";
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            border: 2px solid var(--gold);
+            position: absolute;
+            left: 0;
+            top: 0.45em;
+        }
+
+        :root {
+            --gold: #d4af37;
+        }
+
+        /* common section */
+        .loyalty-section {
+            background: #ffffff;
+            font-family: "Reem Kufi", sans-serif;
+            text-align: center;
+        }
+
+        /* heading */
+        .loyalty-heading {
+            padding: 2.5rem 1rem 1.5rem;
+        }
+
+        .loyalty-heading h2 {
+            font-size: 2.4rem;
+            letter-spacing: 0.12em;
+            font-weight: 600;
+        }
+
+        .gold-text {
+            color: var(--gold);
+        }
+
+        /* gents banner area */
+        .gents-banner .loyalty-image-wrap {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+            background: #f3dbd6;
+            /* हल्का peach जैसा bg */
+        }
+
+        /* image center me */
+        .gents-banner .loyalty-image-wrap img {
+            display: block;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+
+
+        .gents-banner .loyalty-image-wrap::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 140px;
+            background: #ffffff;
+            bottom: -80px;
+            transform: skewY(-4deg);
+            transform-origin: 100% 0;
+        }
+
+        :root {
+            --gold: #d4af37;
+            --text-main: #111;
+        }
+
+        .services-grid {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 5vw;
+            display: flex;
+            justify-content: space-between;
+            gap: 3rem;
+            font-family: "Reem Kufi", sans-serif;
+        }
+
+        /* headings */
+        .service-col h3 {
+            font-size: 1.9rem;
+            margin-bottom: 1.2rem;
+            color: var(--text-main);
+        }
+
+        /* remove default bullets */
+        .service-col ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        /* list styling */
+        .service-col ul li {
+            font-size: 1.15rem;
+            margin: 0.3rem 0;
+            padding-left: 1.6rem;
+            position: relative;
+            line-height: 1.5rem;
+        }
+
+        /* gold bullet */
+        .service-col ul li::before {
+            content: "";
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            border: 2px solid var(--gold);
+            position: absolute;
+            left: 0;
+            top: 0.45rem;
+        }
+
+        :root {
+            --gold: #d4af37;
+            --text-main: #111;
+        }
+
+        /* wrapper */
+        .services-grid.two-col {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 5vw;
+            display: flex;
+            justify-content: space-between;
+            gap: 3rem;
+            font-family: "Reem Kufi", sans-serif;
+        }
+
+        /* heading */
+        .two-col .service-col h3 {
+            font-size: 1.9rem;
+            margin-bottom: 1rem;
+            color: var(--text-main);
+        }
+
+        /* list style */
+        .two-col .service-col ul {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        .two-col .service-col ul li {
+            font-size: 1.15rem;
+            margin: 0.35rem 0;
+            padding-left: 1.6rem;
+            position: relative;
+        }
+
+        /* golden round bullet */
+        .two-col .service-col ul li::before {
+            content: "";
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            border: 2px solid var(--gold);
+            position: absolute;
+            top: 0.48rem;
+            left: 0;
+        }
+        /* services */
+        .loyalty-heading{
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <div class="logo-section">
+                <a href="index.html"><img src="Image/Logo img.jpeg" alt=""></a>
+            </div>
+            <nav>
+                <ul>
+                <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="e-shop.html">E-Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+     
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- header close -->
+    <section class="loyalty-section">
+        <div class="loyalty-heading">
+            <h2>
+                <span class="gold-text">LADIES</span>
+            </h2>
+        </div>
+
+        <div class="loyalty-image-wrap">
+            <!-- yahan apni image ka path lagao -->
+            <img src="Image/ladies-1.png" alt="Ladies Loyalty Banner">
+        </div>
+    </section>
+    <section class="services-grid">
+        <div class="service-col">
+            <h3>Hair Styling</h3>
+            <ul>
+                <li>Hair Cut</li>
+                <li>Ironing</li>
+                <li>Global Colouring</li>
+                <li>Blow Dry</li>
+                <li>Root Touch Up</li>
+                <li>Shampoo &amp; Conditioning</li>
+                <li>Head Massage</li>
+                <li>Roller Setting</li>
+                <li>Oiling</li>
+            </ul>
+        </div>
+
+        <div class="service-col">
+            <h3>Make Up</h3>
+            <ul>
+                <li>Party Make Up</li>
+                <li>Engagement Make Up</li>
+                <li>Bridal &amp; Reception Make Up</li>
+                <li>Base Make Up</li>
+                <li>Eye Make Up</li>
+            </ul>
+        </div>
+
+        <div class="service-col">
+            <h3>Hair Texture</h3>
+            <ul>
+                <li>Rebonding</li>
+                <li>Perming</li>
+                <li>Keratin</li>
+                <li>Colour Protection</li>
+                <li>Smoothening</li>
+            </ul>
+        </div>
+
+        <div class="service-col">
+            <h3>Hair Treatments</h3>
+            <ul>
+                <li>Spa Treatments</li>
+                <li>Volumizing</li>
+                <li>Advanced Hair Moisturising</li>
+                <li>Scalp Treatments</li>
+            </ul>
+        </div>
+    </section>
+    <section class="loyalty-section gents-banner">
+        <div class="loyalty-heading">
+            <h2>
+                <span class="gold-text">GENTS</span>
+            </h2>
+        </div>
+
+        <div class="loyalty-image-wrap">
+
+            <img src="Image/men-1.jpg" alt="Gents Loyalty Banner">
+        </div>
+    </section>
+    <section class="services-grid gents-services">
+        <div class="service-col">
+            <h3>Hair Cut & Finish</h3>
+            <ul>
+                <li>Cut and Hair Care</li>
+                <li>Shampoo &amp; Conditioning</li>
+                <li>Head Massage</li>
+                <li>Beard Styling</li>
+                <li>Hair/Beard Colouring</li>
+            </ul>
+        </div>
+
+        <div class="service-col">
+            <h3>Hair Colour</h3>
+            <ul>
+                <li>Hair Colour<br>(Ammonia &amp; Ammonia Free)</li>
+                <li>Hi - Lites</li>
+                <li>Beard Colour</li>
+            </ul>
+        </div>
+
+        <div class="service-col">
+            <h3>Hair Texture</h3>
+            <ul>
+                <li>Straightening</li>
+                <li>Smoothening</li>
+                <li>Rebonding</li>
+                <li>Perming</li>
+            </ul>
+        </div>
+
+        <div class="service-col">
+            <h3>Hair Treatments</h3>
+            <ul>
+                <li>Hair Spa</li>
+                <li>Advanced Moisturising</li>
+                <li>Scalp Treatments</li>
+                <li>Colour Protection</li>
+            </ul>
+        </div>
+
+    </section>
+    <section services-grid gents-services>
+         <div class="loyalty-heading">
+            <h2>
+                <a href=""><span class="gold-text">SERVICES</span></a>
+            </h2>
+        </div>
+    </section>
+    <section class="services-grid two-col">
+        <div class="service-col">
+            <h3>Skin Care</h3>
+            <ul>
+                <li>Clean Ups</li>
+                <li>Facials</li>
+                <li>Organic Treatments</li>
+                <li>Manicure</li>
+                <li>Pedicure</li>
+            </ul>
+        </div>
+
+        <div class="service-col">
+            <h3>Beard Grooming</h3>
+            <ul>
+                <li>Beard Trim</li>
+                <li>Beard Colour</li>
+                <li>Beard Styling</li>
+                <li>Shave</li>
+                <li>Luxury Shave &amp; Beard Spa</li>
+            </ul>
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- Footer - section -->
+    <footer class="footer">
+        <div class="footer-inner">
+
+            <h1 class="footer-title">GLAMOUR & GROOMING LOUNGE</h1>
+
+            <h3 class="footer-sub">S A L O N</h3>
+
+            <p class="footer-tagline">
+                The Exclusive Unisex Salon in your town acquainted with world-class tools
+                and professionals for stunning looks and absolute luxury.
+            </p>
+
+            <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+
+            <ul class="footer-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="#">E-Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+    </footer>
+</body>
+
+</html>

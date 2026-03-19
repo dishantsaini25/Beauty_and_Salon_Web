@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>E-Shop | Glamour & Grooming Lounge</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+  @import url('https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Reem Kufi",sans-serif;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+body{
+  background:#ffffff;
+  color:#222;
+}
+
+/* HEADER */
+ header{
+      width:100%;
+      background:#000;
+      position:sticky;
+      top:0;
+      z-index:11111;
+    }
+
+    .header-top{
+      max-width:1264px;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:30px;
+      padding:8px 20px;
+    }
+
+    .logo-section{
+      max-width:80px;
+      height:80px;
+      padding:5px;
+    }
+
+    .logo-section img{
+      width:100%;
+      height:100%;
+      border-radius:60px;
+      object-fit:cover;
+      transition:transform 0.3s ease;
+    }
+
+    .logo-section img:hover{
+      transform:scale(1.05);
+    }
+
+    nav{
+      padding:6px 40px;
+      color:#fff;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:30px;
+      text-transform:uppercase;
+      font-size:18px;
+    }
+
+    nav ul li a{
+      transition:color 0.3s ease;
+    }
+
+    nav ul li a:hover{
+      color:#d4af37;
+    }
+
+/* ESHOP HERO */
+.eshop-hero{
+  background-image:url('img/bg2.jpg');
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+  padding:80px 56px;
+  text-align:center;
+  border-bottom:3px solid #d4af37;
+  width:100%;
+  /* height:500px; */
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+.eshop-hero h1{
+  font-size:56px;
+  margin-bottom:16px;
+  color:#d4af37;
+  letter-spacing:0.06em;
+  text-shadow:3px 3px 10px rgba(0,0,0,0.7);
+  font-weight:700;
+}
+
+.eshop-hero p{
+  font-size:18px;
+  color:#fff;
+  max-width:800px;
+  margin:0 auto;
+  text-shadow:3px 3px 8px rgba(0,0,0,0.7);
+  font-weight:500;
+  line-height:1.6;
+}
+
+
+/* FILTER & SEARCH */
+.eshop-container{
+  max-width:1264px;
+  margin:0 auto;
+  padding:48px 56px;
+}
+
+.filter-bar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:24px;
+  margin-bottom:48px;
+  flex-wrap:wrap;
+}
+
+.search-box{
+  flex:1;
+  min-width:250px;
+  display:flex;
+  align-items:center;
+  background:#fff;
+  border:2px solid #d4af37;
+  padding:12px 20px;
+  border-radius:6px;
+  transition:all 0.3s ease;
+}
+
+.search-box:focus-within{
+  box-shadow:0 0 20px rgba(212,175,55,0.3);
+}
+
+.search-box input{
+  flex:1;
+  background:transparent;
+  border:none;
+  color:#222;
+  font-size:15px;
+  outline:none;
+}
+
+.search-box input::placeholder{
+  color:#999;
+}
+
+.search-box i{
+  color:#d4af37;
+  font-size:18px;
+  cursor:pointer;
+  transition:transform 0.3s ease;
+}
+
+.search-box i:hover{
+  transform:scale(1.2);
+}
+
+.filter-group{
+  display:flex;
+  gap:16px;
+}
+
+.filter-btn{
+  padding:12px 24px;
+  background:#d4af37;
+  border:none;
+  color:#000;
+  cursor:pointer;
+  text-transform:uppercase;
+  font-size:14px;
+  transition:all 0.3s ease;
+}
+
+.filter-btn:hover{
+  background:#c99c2e;
+  transform:translateY(-2px);
+}
+
+.filter-btn.active{
+  background:#000;
+  color:#d4af37;
+  border:2px solid #d4af37;
+}
+
+/* CATEGORIES */
+.category-section{
+  background:#f8f8f8;
+  padding:48px 56px;
+  margin-bottom:48px;
+  border:2px solid #e0e0e0;
+}
+
+.category-title{
+  font-size:24px;
+  margin-bottom:32px;
+  color:#d4af37;
+  text-transform:uppercase;
+}
+
+.category-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+  gap:24px;
+}
+
+.category-card{
+  position:relative;
+  height:300px;
+  border:2px solid #ddd;
+  cursor:pointer;
+  transition:all 0.3s ease;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  padding:32px 24px;
+  text-align:center;
+  overflow:hidden;
+}
+
+.category-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.5);
+  z-index:1;
+  transition:background 0.3s ease;
+}
+
+.category-card:hover::before{
+  background:rgba(0,0,0,0.3);
+}
+
+.category-card:hover{
+  border-color:#d4af37;
+  transform:translateY(-4px);
+  box-shadow:0 8px 24px rgba(212,175,55,0.2);
+}
+
+.category-content{
+  position:relative;
+  z-index:2;
+}
+
+.category-icon{
+  font-size:36px;
+  color:#d4af37;
+  margin-bottom:16px;
+  transition:transform 0.3s ease;
+}
+
+.category-card:hover .category-icon{
+  transform:scale(1.15);
+}
+
+.category-name{
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:8px;
+  color:#fff;
+}
+
+.category-count{
+  font-size:14px;
+  color:#ddd;
+}
+
+/* CATEGORY BACKGROUNDS */
+.category-hair{
+  background-image:url('https://lookskart.com/cdn/shop/files/Untitled_design_9.png?v=1750767377');
+}
+
+.category-skin{
+  background-image:url('https://lookskart.com/cdn/shop/files/Rahu-Ketu_Thumbnails_8.jpg?v=1746088141');
+}
+
+.category-grooming{
+  background-image:url('https://lookskart.com/cdn/shop/files/Rahu-Ketu_Thumbnails_10.png?v=1746088014');
+}
+
+.category-treatment{
+  background-image:url('https://lookskart.com/cdn/shop/files/combo-products.png?v=1671690309');
+}
+
+/* PRODUCTS TITLE */
+.products-title{
+  font-size:28px;
+  margin:48px 0 32px;
+  color:#d4af37;
+  text-transform:uppercase;
+}
+
+/* PRODUCT GRID */
+.products-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));
+  gap:32px;
+  margin-bottom:64px;
+}
+
+.product-card{
+  background:#fff;
+  border:2px solid #ddd;
+  transition:all 0.3s ease;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-card:hover{
+  border-color:#d4af37;
+  box-shadow:0 12px 40px rgba(212,175,55,0.2);
+  transform:translateY(-8px);
+}
+
+.product-image{
+  width:100%;
+  height:280px;
+  background-size:cover;
+  background-position:center;
+  overflow:hidden;
+  position:relative;
+}
+
+/* PRODUCT IMAGE BACKGROUNDS */
+.product-card:nth-child(1) .product-image{
+  background-image:url('https://images.pexels.com/photos/3355398/pexels-photo-3355398.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&dpr=1');
+}
+
+.product-card:nth-child(2) .product-image{
+  background-image:url('https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&dpr=1');
+}
+
+.product-card:nth-child(3) .product-image{
+  background-image:url('https://images.pexels.com/photos/3993642/pexels-photo-3993642.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&dpr=1');
+}
+
+.product-card:nth-child(4) .product-image{
+  background-image:url('https://images.pexels.com/photos/3836292/pexels-photo-3836292.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&dpr=1');
+}
+
+.product-card:nth-child(5) .product-image{
+  background-image:url('https://images.pexels.com/photos/3973755/pexels-photo-3973755.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&dpr=1');
+}
+
+.product-card:nth-child(6) .product-image{
+  background-image:url('https://images.pexels.com/photos/3938023/pexels-photo-3938023.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&dpr=1');
+}
+
+.product-card:nth-child(7) .product-image{
+  background-image:url('https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&dpr=1');
+}
+
+.product-card:nth-child(8) .product-image{
+  background-image:url('https://images.pexels.com/photos/3902882/pexels-photo-3902882.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&dpr=1');
+}
+
+.product-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform 0.3s ease;
+}
+
+.product-card:hover .product-image img{
+  transform:scale(1.1);
+}
+
+.product-badge{
+  position:absolute;
+  top:16px;
+  right:16px;
+  background:#d4af37;
+  color:#000;
+  padding:8px 16px;
+  font-size:12px;
+  font-weight:600;
+  text-transform:uppercase;
+  animation:pulse 2s infinite;
+  z-index:10;
+}
+
+@keyframes pulse{
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+}
+
+.product-info{
+  padding:24px;
+}
+
+.product-category{
+  font-size:12px;
+  color:#d4af37;
+  text-transform:uppercase;
+  margin-bottom:8px;
+  letter-spacing:1px;
+}
+
+.product-name{
+  font-size:18px;
+  margin-bottom:8px;
+  font-weight:600;
+  transition:color 0.3s ease;
+  color:#222;
+}
+
+.product-card:hover .product-name{
+  color:#d4af37;
+}
+
+.product-desc{
+  font-size:14px;
+  color:#666;
+  margin-bottom:16px;
+  line-height:1.6;
+}
+
+.product-rating{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:16px;
+  font-size:14px;
+}
+
+.stars{
+  color:#d4af37;
+}
+
+.product-footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.product-price{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.price-current{
+  font-size:20px;
+  font-weight:700;
+  color:#d4af37;
+}
+
+.price-original{
+  font-size:14px;
+  color:#999;
+  text-decoration:line-through;
+}
+
+.product-btn{
+  padding:10px 20px;
+  background:#d4af37;
+  border:none;
+  color:#000;
+  cursor:pointer;
+  font-size:13px;
+  font-weight:600;
+  text-transform:uppercase;
+  transition:all 0.3s ease;
+}
+
+.product-btn:hover{
+  background:#c99c2e;
+  transform:translateY(-2px);
+  box-shadow:0 4px 12px rgba(212,175,55,0.3);
+}
+
+/* PROMO BANNER */
+.promo-banner{
+  background:linear-gradient(135deg, #d4af37 0%, #c99c2e 100%);
+  padding:64px 56px;
+  margin-bottom:48px;
+  text-align:center;
+  border-radius:8px;
+}
+
+.promo-banner h2{
+  font-size:42px;
+  color:#000;
+  margin-bottom:16px;
+}
+
+.promo-banner p{
+  font-size:18px;
+  color:#111;
+  margin-bottom:24px;
+}
+
+.promo-btn{
+  padding:14px 48px;
+  background:#000;
+  color:#d4af37;
+  border:none;
+  cursor:pointer;
+  font-size:16px;
+  font-weight:600;
+  text-transform:uppercase;
+  transition:all 0.3s ease;
+}
+
+.promo-btn:hover{
+  background:#333;
+  transform:translateY(-3px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* PAGINATION */
+.pagination{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  margin:48px 0;
+}
+
+.pagination a,
+.pagination span{
+  padding:10px 16px;
+  border:2px solid #d4af37;
+  color:#d4af37;
+  cursor:pointer;
+  transition:all 0.3s ease;
+}
+
+.pagination a:hover{
+  background:#d4af37;
+  color:#000;
+  transform:scale(1.1);
+}
+
+.pagination .active{
+  background:#d4af37;
+  color:#000;
+}
+
+/* FOOTER */
+.footer{
+  background:#d4af37;
+  padding:48px 56px 32px;
+  text-align:center;
+  margin-top:64px;
+}
+
+.footer-title{
+  font-size:42px;
+  font-weight:700;
+  margin-bottom:10px;
+  color:#000;
+}
+
+.footer-sub{
+  font-size:22px;
+  letter-spacing:8px;
+  margin-bottom:16px;
+  color:#000;
+}
+
+.footer-tagline{
+  max-width:760px;
+  margin:8px auto 24px;
+  font-size:16px;
+  color:#111;
+  line-height:1.6;
+}
+
+.footer-social{
+  margin:24px 0;
+}
+
+.footer-social a{
+  margin:0 12px;
+  font-size:24px;
+  color:#000;
+  border:2px solid #000;
+  width:43px;
+  height:43px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  transition:all 0.3s ease;
+}
+
+.footer-social a:hover{
+  background:#000;
+  color:#d4af37;
+  transform:scale(1.1);
+}
+
+.footer-menu{
+  list-style:none;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:32px;
+  text-transform:uppercase;
+  margin-top:32px;
+}
+
+.footer-menu li a{
+  color:#000;
+  font-size:16px;
+  transition:all 0.3s ease;
+}
+
+.footer-menu li a:hover{
+  color:#fff;
+  text-shadow:0 0 8px rgba(0,0,0,0.3);
+}
+
+
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-top">
+      <div class="logo-section">
+        <a href="index.html"><img src="img/logo.jpg" alt="Logo"></a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="e-shop.html">E-Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ESHOP HERO -->
+  <section class="eshop-hero">
+    <h1>Premium Beauty & Grooming Products</h1>
+    <p>Discover our exclusive collection of premium salon-quality products for hair, skin, and grooming</p>
+  </section>
+
+  <!-- MAIN CONTAINER -->
+  <div class="eshop-container">
+
+    <!-- FILTER & SEARCH -->
+    <div class="filter-bar">
+      <div class="search-box">
+        <input type="text" placeholder="Search products...">
+        <i class="fas fa-search"></i>
+      </div>
+      <div class="filter-group">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Hair Care</button>
+        <button class="filter-btn">Skin Care</button>
+        <button class="filter-btn">Grooming</button>
+      </div>
+    </div>
+
+    <!-- CATEGORIES WITH BACKGROUND IMAGES -->
+    <section class="category-section">
+      <h2 class="category-title">Shop by Category</h2>
+      <div class="category-grid">
+        <div class="category-card category-hair">
+          <div class="category-content">
+            <div class="category-icon"><i class="fas fa-scissors"></i></div>
+            <h3 class="category-name">Hair Care</h3>
+            <p class="category-count">45 Products</p>
+          </div>
+        </div>
+        <div class="category-card category-skin">
+          <div class="category-content">
+            <div class="category-icon"><i class="fas fa-spa"></i></div>
+            <h3 class="category-name">Skin Care</h3>
+            <p class="category-count">38 Products</p>
+          </div>
+        </div>
+        <div class="category-card category-grooming">
+          <div class="category-content">
+            <div class="category-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+            <h3 class="category-name">Grooming</h3>
+            <p class="category-count">52 Products</p>
+          </div>
+        </div>
+        <div class="category-card category-treatment">
+          <div class="category-content">
+            <div class="category-icon"><i class="fas fa-droplet"></i></div>
+            <h3 class="category-name">Treatments</h3>
+            <p class="category-count">34 Products</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <h2 class="products-title">Featured Products</h2>
+    <div class="products-grid">
+      
+      <!-- Product 1 -->
+      <div class="product-card">
+        <div class="product-image">
+          <img src="img/product1.jpg" alt="Premium Hair Shampoo">
+          <span class="product-badge">20% OFF</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Hair Care</p>
+          <h3 class="product-name">Premium Hair Shampoo</h3>
+          <p class="product-desc">Professional grade shampoo with natural ingredients for silky hair</p>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span>(124 reviews)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹599</span>
+              <span class="price-original">₹749</span>
+            </div>
+            <button class="product-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <div class="product-image">
+          <img src="img/product2.jpg" alt="Hair Conditioner">
+          <span class="product-badge">15% OFF</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Hair Care</p>
+          <h3 class="product-name">Luxury Hair Conditioner</h3>
+          <p class="product-desc">Deep conditioning formula for damaged and dry hair restoration</p>
+          <div class="product-rating">
+            <span class="stars">★★★★☆</span>
+            <span>(89 reviews)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹449</span>
+              <span class="price-original">₹529</span>
+            </div>
+            <button class="product-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <div class="product-image">
+          <img src="img/product3.jpg" alt="Face Cleanser">
+          <span class="product-badge">25% OFF</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Skin Care</p>
+          <h3 class="product-name">Gentle Face Cleanser</h3>
+          <p class="product-desc">Mild formula that removes dirt without disturbing natural oils</p>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span>(156 reviews)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹349</span>
+              <span class="price-original">₹465</span>
+            </div>
+            <button class="product-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <div class="product-image">
+          <img src="img/product4.jpg" alt="Beard Oil">
+          <span class="product-badge">10% OFF</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Grooming</p>
+          <h3 class="product-name">Premium Beard Oil</h3>
+          <p class="product-desc">Nourishing oil blend for soft and healthy beard growth</p>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span>(201 reviews)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹399</span>
+              <span class="price-original">₹443</span>
+            </div>
+            <button class="product-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <div class="product-image">
+          <img src="img/product5.jpg" alt="Hair Serum">
+          <span class="product-badge">30% OFF</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Hair Care</p>
+          <h3 class="product-name">Anti-Frizz Hair Serum</h3>
+          <p class="product-desc">Advanced serum to control frizz and add shine to dull hair</p>
+          <div class="product-rating">
+            <span class="stars">★★★★☆</span>
+            <span>(98 reviews)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹549</span>
+              <span class="price-original">₹785</span>
+            </div>
+            <button class="product-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card">
+        <div class="product-image">
+          <img src="img/product6.jpg" alt="Face Moisturizer">
+          <span class="product-badge">18% OFF</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Skin Care</p>
+          <h3 class="product-name">Hydrating Face Moisturizer</h3>
+          <p class="product-desc">Lightweight moisturizer for all skin types with SPF protection</p>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span>(167 reviews)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹649</span>
+              <span class="price-original">₹792</span>
+            </div>
+            <button class="product-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product-card">
+        <div class="product-image">
+          <img src="img/product7.jpg" alt="Hair Mask">
+          <span class="product-badge">22% OFF</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Hair Care</p>
+          <h3 class="product-name">Intensive Hair Mask</h3>
+          <p class="product-desc">Weekly treatment for deep nourishment and repair of damaged hair</p>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span>(143 reviews)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹499</span>
+              <span class="price-original">₹640</span>
+            </div>
+            <button class="product-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-card">
+        <div class="product-image">
+          <img src="img/product8.jpg" alt="Sunscreen">
+          <span class="product-badge">20% OFF</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Skin Care</p>
+          <h3 class="product-name">SPF 50 Sunscreen</h3>
+          <p class="product-desc">Broad spectrum sun protection with water-resistant formula</p>
+          <div class="product-rating">
+            <span class="stars">★★★★☆</span>
+            <span>(112 reviews)</span>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="price-current">₹449</span>
+              <span class="price-original">₹561</span>
+            </div>
+            <button class="product-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PROMO BANNER -->
+    <section class="promo-banner">
+      <h2>Special Offer This Week</h2>
+      <p>Get flat 50% off on selected grooming products. Limited time offer!</p>
+      <button class="promo-btn">Shop Now</button>
+    </section>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <span class="active">1</span>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#">→</a>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <h1 class="footer-title">GLAMOUR & GROOMING LOUNGE</h1>
+      <h3 class="footer-sub">S A L O N</h3>
+      <p class="footer-tagline">
+        The Exclusive Unisex Salon in your town acquainted with world-class tools
+        and professionals for stunning looks and absolute luxury.
+      </p>
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <ul class="footer-menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">E-Shop</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

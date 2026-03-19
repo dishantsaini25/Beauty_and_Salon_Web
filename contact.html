@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .section-3-bg {
+            width: 100%;
+            min-height: 450px;
+            background-image: url('../Image/background-img-cont.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        :root {
+    --gold: #d4af37;
+    --text-main: #111111;
+    --text-light: #555555;
+    --line: #cccccc;
+    --font-main: "Reem Kufi", sans-serif;
+}
+
+/* whole section */
+.contact-section {
+    max-width: 1200px;
+    margin: 3rem auto 4rem;
+    padding: 0 5vw;
+    font-family: var(--font-main);
+    color: var(--text-main);
+}
+
+.contact-title {
+    text-align: center;
+    font-size: 2.3rem;
+    letter-spacing: 0.12em;
+    margin-bottom: 2.5rem;
+}
+
+/* 2 columns */
+.contact-grid {
+    display: flex;
+    gap: 4rem;
+    justify-content: space-between;
+}
+
+/* headings inside columns */
+.contact-subtitle {
+    font-size: 1.4rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle-line {
+    height: 1px;
+    background: #ddd;
+    margin-bottom: 1.5rem;
+}
+
+/* LEFT SIDE */
+.contact-info {
+    list-style: none;
+    margin: 0 0 2rem;
+    padding: 0;
+}
+
+.contact-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    margin-bottom: 0.7rem;
+    font-size: 0.98rem;
+}
+
+.contact-info i {
+    color: var(--gold);
+    margin-top: 0.15rem;
+}
+
+.contact-info p {
+    margin: 0;
+}
+
+.follow-us p {
+    margin-bottom: 0.6rem;
+    font-size: 0.98rem;
+}
+
+.social-links a {
+    display: inline-flex;
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5px;
+    background: #4267b2;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.social-links a:nth-child(2) { background: #1da1f2; }
+.social-links a:nth-child(3) { background: #e1306c; }
+
+/* RIGHT SIDE */
+.contact-note {
+    font-size: 0.95rem;
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+}
+
+.query-form {
+    max-width: 420px;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 0.3rem;
+}
+
+.input-row i {
+    color: var(--gold);
+    font-size: 0.9rem;
+}
+
+/* inputs & textarea */
+.input-row input,
+.input-row textarea {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 0.98rem;
+    font-family: var(--font-main);
+    padding: 0.25rem 0;
+}
+
+.input-row textarea {
+    resize: vertical;
+}
+
+/* fake captcha box */
+
+/* send button */
+.send-btn {
+    background: var(--gold);
+    border: none;
+    padding: 0.9rem 2.8rem;
+    font-size: 1rem;
+    font-family: var(--font-main);
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+.about-section {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 5vw;
+}
+
+.about-inner h2 {
+    font-size: 1.9rem;
+    margin-bottom: 1.4rem;
+    color: #111;
+    letter-spacing: 0.02em;
+}
+
+.about-inner p {
+    font-size: 1.08rem;
+    line-height: 1.8rem;
+    color: #333;
+    margin-bottom: 1.4rem;
+    max-width: 950px;
+}
+
+
+    </style>
+</head>
+<header>
+    <div class="header-top">
+        <div class="logo-section">
+            <a href="index.html"><img src="Image/Logo img.jpeg" alt=""></a>
+        </div>
+        <nav>
+            <ul>
+                    <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="e-shop.html">E-Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+  
+            </ul>
+        </nav>
+    </div>
+</header>
+<!-- header close -->
+<section class="section-3-bg"></section>
+<section class="contact-section" id="contact">
+    <h2 class="contact-title">CONTACT US</h2>
+
+    <div class="contact-grid">
+        <!-- LEFT : HEAD OFFICE -->
+        <div class="contact-left">
+            <h3 class="contact-subtitle">HEAD OFFICE</h3>
+            <div class="subtitle-line"></div>
+
+            <ul class="contact-info">
+                <li>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>In vaishali nagar, jaipur</p>
+                </li>
+                <li>
+                    <i class="fa-solid fa-phone"></i>
+                    <p>1800 212 56657</p>
+                </li>
+                <li>
+                    <i class="fa-regular fa-clock"></i>
+                    <p>Open until 10:00 PM</p>
+                </li>
+                <li>
+                    <i class="fa-solid fa-at"></i>
+                    <p><strong>Careers:</strong> careers@example.com</p>
+                </li>
+                <li>
+                    <i class="fa-solid fa-at"></i>
+                    <p><strong>Academy:</strong> academy@example.com</p>
+                </li>
+                <li>
+                    <i class="fa-regular fa-comment-dots"></i>
+                    <p><strong>Feedback:</strong> customercare@example.com</p>
+                </li>
+                <li>
+                    <i class="fa-solid fa-briefcase"></i>
+                    <p><strong>Franchise Opportunities:</strong> franchise@example.com</p>
+                </li>
+            </ul>
+
+            <div class="follow-us">
+                <p>Follow us</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT : SEND QUERY FORM -->
+        <div class="contact-right">
+            <h3 class="contact-subtitle">SEND QUERY</h3>
+            <div class="subtitle-line"></div>
+
+            <p class="contact-note">
+                Kindly fill up your details and submit your query
+            </p>
+
+            <form class="query-form">
+                <div class="input-row">
+                    <i class="fa-regular fa-user"></i>
+                    <input type="text" placeholder="Name*" required>
+                </div>
+
+                <div class="input-row">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" placeholder="Email Id*" required>
+                </div>
+
+                <div class="input-row">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel" placeholder="Contact*" required>
+                </div>
+
+                <div class="input-row">
+                    <i class="fa-regular fa-comment-dots"></i>
+                    <textarea rows="3" placeholder="Query*" required></textarea>
+                </div>
+
+                <!-- dummy recaptcha box -->
+                
+
+                <button type="submit" class="send-btn">Send Query</button>
+            </form>
+           
+        </div>
+    </div>
+</section>
+<section class="about-section">
+    <div class="about-inner">
+
+        <h2>Glamour &amp; Grooming Lounge – Largest Salon  in Jaipur</h2>
+
+        <p>
+            Glamour &amp; Grooming Lounge is an award-winning, elite unisex salon that provides a range 
+            of makeovers and treatment options for both men and women. Why is Glamour &amp; Grooming Lounge 
+            the right choice? We have multiple branches across India and internationally with years of 
+            expertise and thousands of loyal customers, which makes us one of the most trusted and 
+            luxurious salon brands in the country. Our salons are easily accessible and located in the 
+            most happening places of the cities. Moreover, the services we provide are handled by 
+            award-winning stylists.
+        </p>
+
+        <p>
+            Our stylists are always updated with the latest trends and techniques to give you the best 
+            services with utmost comfort. If you’re looking for any sort of beauty and hair services and 
+            not quite sure of your requirement, our experts can recommend the best options and make sure 
+            that you receive premium services at our salon.
+        </p>
+
+    </div>
+</section>
+
+
+
+<!-- Footer - section -->
+<footer class="footer">
+    <div class="footer-inner">
+
+        <h1 class="footer-title">GLAMOUR & GROOMING LOUNGE</h1>
+
+        <h3 class="footer-sub">S A L O N</h3>
+
+        <p class="footer-tagline">
+            The Exclusive Unisex Salon in your town acquainted with world-class tools
+            and professionals for stunning looks and absolute luxury.
+        </p>
+
+        <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+
+        <ul class="footer-menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">E-Shop</a></li>
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+
+    </div>
+</footer>
+
+<body>
+
+</body>
+
+</html>
